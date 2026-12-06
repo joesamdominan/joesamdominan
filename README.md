@@ -1,4 +1,4 @@
-## # Hi, I'm Samuel Joseph 👋
+##  Hi, I'm Samuel Joseph 👋
 
 ### Data Science | Machine Learning | Data Analytics
 
